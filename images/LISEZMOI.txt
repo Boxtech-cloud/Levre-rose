@@ -5,7 +5,7 @@ produits/       Photo principale de chaque produit
 galerie/        Photos de la section « Ils l’ont adopté »
 avant-apres/    Paires avant / après pour le comparateur
                 paire-1, paire-2, paire-3 : photos fournies ensuite
-                p10, p11, p12 : portraits avant / après distincts
+                p10, p11, p12 : recadrages carrés alignés sur la bouche
 sources/        Photos d’origine (non affichées telles quelles sur la page)
 
 Pour ajouter une photo : déposez le fichier dans le bon dossier,

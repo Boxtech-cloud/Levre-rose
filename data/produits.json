@@ -66,54 +66,51 @@
           }
         },
         {
-          "affichage": "cote",
           "avant": {
             "base": "images/avant-apres/p10-avant",
-            "widths": [480, 864],
-            "largeur": 864,
-            "hauteur": 1152,
-            "alt": "Portrait avant application, paire 10"
+            "widths": [280, 338],
+            "largeur": 338,
+            "hauteur": 338,
+            "alt": "Lèvres avant application, paire 10"
           },
           "apres": {
             "base": "images/avant-apres/p10-apres",
-            "widths": [480, 864],
-            "largeur": 864,
-            "hauteur": 1152,
-            "alt": "Portrait après application, paire 10"
+            "widths": [280, 338],
+            "largeur": 338,
+            "hauteur": 338,
+            "alt": "Lèvres après application, paire 10"
           }
         },
         {
-          "affichage": "cote",
           "avant": {
             "base": "images/avant-apres/p11-avant",
-            "widths": [480, 864],
-            "largeur": 864,
-            "hauteur": 1152,
-            "alt": "Portrait avant application, paire 11"
+            "widths": [280, 374],
+            "largeur": 374,
+            "hauteur": 374,
+            "alt": "Lèvres avant application, paire 11"
           },
           "apres": {
             "base": "images/avant-apres/p11-apres",
-            "widths": [480, 864],
-            "largeur": 864,
-            "hauteur": 1152,
-            "alt": "Portrait après application, paire 11"
+            "widths": [280, 374],
+            "largeur": 374,
+            "hauteur": 374,
+            "alt": "Lèvres après application, paire 11"
           }
         },
         {
-          "affichage": "cote",
           "avant": {
             "base": "images/avant-apres/p12-avant",
-            "widths": [480, 864],
-            "largeur": 864,
-            "hauteur": 1152,
-            "alt": "Portrait avant application, paire 12"
+            "widths": [320, 457],
+            "largeur": 457,
+            "hauteur": 457,
+            "alt": "Lèvres avant application, paire 12"
           },
           "apres": {
             "base": "images/avant-apres/p12-apres",
-            "widths": [480, 864],
-            "largeur": 864,
-            "hauteur": 1152,
-            "alt": "Portrait après application, paire 12"
+            "widths": [320, 457],
+            "largeur": 457,
+            "hauteur": 457,
+            "alt": "Lèvres après application, paire 12"
           }
         }
       ]

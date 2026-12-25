@@ -234,13 +234,13 @@ Deux affichages existent :
 - sans champ `affichage`, ou `"affichage": "curseur"` : curseur glissant, pour deux photos cadrées de la même façon
 - `"affichage": "cote"` : photos côte à côte sur ordinateur, et fondu Avant / Après sur téléphone. À utiliser quand l’avant et l’après sont deux photos distinctes, prises à des moments différents
 
-Exemple pour une paire de portraits :
+Exemple pour une paire de portraits non alignés :
 
 ```json
 {
   "affichage": "cote",
-  "avant": "images/avant-apres/p10-avant.jpg",
-  "apres": "images/avant-apres/p10-apres.jpg"
+  "avant": "images/avant-apres/portrait-avant.jpg",
+  "apres": "images/avant-apres/portrait-apres.jpg"
 }
 ```
 
@@ -249,11 +249,11 @@ Paires actuellement branchées pour Lèvre Rose :
 - `images/avant-apres/paire-1-avant.jpg` et `paire-1-apres.jpg` — photo fournie `paire-1` (gauche = avant, droite = après)
 - `images/avant-apres/paire-2-avant.jpg` et `paire-2-apres.jpg` — photo fournie `paire-2`
 - `images/avant-apres/paire-3-avant.jpg` et `paire-3-apres.jpg` — photo fournie `paire-3`, bas recadré
-- `images/avant-apres/p10-avant.jpg` et `p10-apres.jpg` — portraits distincts, affichage côte à côte
-- `images/avant-apres/p11-avant.jpg` et `p11-apres.jpg` — portraits distincts, affichage côte à côte
-- `images/avant-apres/p12-avant.jpg` et `p12-apres.jpg` — portraits distincts, affichage côte à côte
+- `images/avant-apres/p10-avant.jpg` et `p10-apres.jpg` — recadrages carrés du bas du visage, lèvres alignées, curseur glissant
+- `images/avant-apres/p11-avant.jpg` et `p11-apres.jpg` — recadrages carrés du bas du visage, lèvres alignées, curseur glissant
+- `images/avant-apres/p12-avant.jpg` et `p12-apres.jpg` — recadrages carrés du bas du visage, lèvres alignées, curseur glissant
 
-Les fichiers d’origine restent dans `images/sources/` si vous devez les reprendre.
+Les portraits d’origine restent dans `images/sources/` (`p10-avant.jpg`, `p10-apres.jpg`, et de même pour `p11` et `p12`) si vous devez les reprendre.
 
 ---
 

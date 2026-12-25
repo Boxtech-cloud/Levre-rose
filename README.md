@@ -63,6 +63,6 @@ Le détail des champs est dans `GUIDE-MODIFICATION.md`.
 Le comparateur lit les paires dans `data/produits.json` (`avantApres`). Six paires sont branchées :
 
 - trois paires découpées dans `images/sources/paire-1.jpg`, `paire-2.jpg` et `paire-3.jpg` (gauche = avant, droite = après, trait blanc central retiré ; sur la paire 3, le bas a été recadré) ;
-- trois paires de portraits distincts `p10`, `p11` et `p12`. Ces photos ne sont pas recadrées. Elles s’affichent côte à côte sur ordinateur, et en fondu Avant / Après sur téléphone (`"affichage": "cote"`).
+- trois paires `p10`, `p11` et `p12`, recadrées en carré sur le bas du visage (du nez au menton), avec les lèvres alignées. Elles utilisent le même curseur glissant que les trois premières paires. Les portraits entiers restent dans `images/sources/`.
 
 Les libellés du comparateur sont **Avant** et **Après**. Pour remplacer une photo, changez le fichier et le chemin dans `data/produits.json`. Le détail est dans `GUIDE-MODIFICATION.md`.
