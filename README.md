@@ -60,9 +60,8 @@ Le détail des champs est dans `GUIDE-MODIFICATION.md`.
 
 ## Photos avant / après
 
-Le comparateur lit les paires dans `data/produits.json` (`avantApres`). Huit paires sont branchées :
+Le comparateur lit les paires dans `data/produits.json` (`avantApres`). Six paires sont branchées :
 
-- deux paires découpées dans la grille cliente `images/sources/grille-avant-apres.jpg` (haut = avant, bas = après) ;
 - trois paires découpées dans `images/sources/paire-1.jpg`, `paire-2.jpg` et `paire-3.jpg` (gauche = avant, droite = après, trait blanc central retiré ; sur la paire 3, le bas a été recadré) ;
 - trois paires de portraits distincts `p10`, `p11` et `p12`. Ces photos ne sont pas recadrées. Elles s’affichent côte à côte sur ordinateur, et en fondu Avant / Après sur téléphone (`"affichage": "cote"`).
 

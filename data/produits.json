@@ -19,38 +19,6 @@
       "avantApres": [
         {
           "avant": {
-            "base": "images/avant-apres/serie-1-avant",
-            "widths": [240],
-            "largeur": 240,
-            "hauteur": 240,
-            "alt": "Lèvres avant application du baume Lèvre Rose, photo cliente"
-          },
-          "apres": {
-            "base": "images/avant-apres/serie-1-apres",
-            "widths": [240],
-            "largeur": 240,
-            "hauteur": 240,
-            "alt": "Lèvres après application du baume Lèvre Rose, photo cliente"
-          }
-        },
-        {
-          "avant": {
-            "base": "images/avant-apres/serie-2-avant",
-            "widths": [240],
-            "largeur": 240,
-            "hauteur": 240,
-            "alt": "Lèvres avant application du baume Lèvre Rose, seconde photo cliente"
-          },
-          "apres": {
-            "base": "images/avant-apres/serie-2-apres",
-            "widths": [240],
-            "largeur": 240,
-            "hauteur": 240,
-            "alt": "Lèvres après application du baume Lèvre Rose, seconde photo cliente"
-          }
-        },
-        {
-          "avant": {
             "base": "images/avant-apres/paire-1-avant",
             "widths": [400, 636],
             "largeur": 636,

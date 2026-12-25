@@ -246,8 +246,6 @@ Exemple pour une paire de portraits :
 
 Paires actuellement branchées pour Lèvre Rose :
 
-- `images/avant-apres/serie-1-avant.jpg` et `serie-1-apres.jpg` — grille d’origine, colonne de gauche (haut = avant, bas = après)
-- `images/avant-apres/serie-2-avant.jpg` et `serie-2-apres.jpg` — grille d’origine, colonne de droite
 - `images/avant-apres/paire-1-avant.jpg` et `paire-1-apres.jpg` — photo fournie `paire-1` (gauche = avant, droite = après)
 - `images/avant-apres/paire-2-avant.jpg` et `paire-2-apres.jpg` — photo fournie `paire-2`
 - `images/avant-apres/paire-3-avant.jpg` et `paire-3-apres.jpg` — photo fournie `paire-3`, bas recadré
