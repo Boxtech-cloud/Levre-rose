@@ -36,9 +36,11 @@ Le site est 100 % statique. Il se publie tel quel, sans étape de compilation.
 
 Le site est publié depuis la branche `main` par le workflow `.github/workflows/pages.yml`.
 
-Adresse publique : `https://boxtech-cloud.github.io/levre-rose/`
+Adresse publique : `https://levrerose.profitos.org/`
 
-Les chemins du site sont relatifs (`css/…`, `images/…`, `data/produits.json`, `fonts/…`, `og.jpg`). Ils fonctionnent donc sous ce sous-dossier.
+L’ancienne adresse `https://boxtech-cloud.github.io/Levre-rose/` redirige vers ce domaine une fois le domaine personnalisé actif.
+
+Les chemins du site restent relatifs (`css/…`, `images/…`, `data/produits.json`, `fonts/…`). Les balises `canonical`, `og:url`, `og:image` et `twitter:image`, ainsi que `sitemap.xml`, utilisent l’adresse absolue `https://levrerose.profitos.org/`.
 
 ## Modifier un produit depuis github.com
 

@@ -9,7 +9,7 @@ Les deux seuls fichiers à éditer sont :
 
 Ouvrez-les avec un éditeur de texte simple (Bloc-notes, TextEdit, ou l’éditeur de fichiers de votre hébergeur). Enregistrez, puis rechargez la page.
 
-Le site public est ici : `https://boxtech-cloud.github.io/levre-rose/`
+Le site public est ici : `https://levrerose.profitos.org/`
 
 ## Modifier depuis github.com
 
@@ -18,7 +18,7 @@ Vous pouvez tout faire depuis le navigateur, sans installer de logiciel.
 1. Ouvrez le dépôt `Boxtech-cloud/Levre-rose` sur github.com.
 2. Pour changer un produit, ouvrez `data/produits.json`, cliquez sur le crayon **Edit**, modifiez le texte, puis cliquez sur **Commit changes**.
 3. Pour ajouter une photo, ouvrez le dossier `images/produits/` ou `images/avant-apres/`, cliquez sur **Add file → Upload files**, déposez le fichier, puis **Commit changes**. Indiquez ensuite le chemin de la photo dans `data/produits.json`.
-4. Attendez environ 1 minute. GitHub Pages met le site à jour tout seul. Rechargez `https://boxtech-cloud.github.io/levre-rose/`.
+4. Attendez environ 1 minute. GitHub Pages met le site à jour tout seul. Rechargez `https://levrerose.profitos.org/`.
 
 Gardez les guillemets et les virgules dans les fichiers JSON. Un oubli empêche la page de lire le catalogue.
 
