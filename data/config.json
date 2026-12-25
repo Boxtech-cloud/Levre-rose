@@ -1,0 +1,77 @@
+{
+  "marque": "Lèvre Rose",
+  "signature": "by Naël",
+  "accroche": "La douceur qui sublime vos lèvres.",
+  "titrePage": "Lèvre Rose by Naël",
+  "descriptionPage": "Lèvre Rose by Naël, baume à lèvres. La douceur qui sublime vos lèvres. 1 000 FCFA. Commande par WhatsApp. Fabriqué par Akim Cosmétiques, Douala, Cameroun.",
+  "whatsapp": {
+    "numero": "237658454516",
+    "affichage": "+237 6 58 45 45 16",
+    "messageModele": "Bonjour, je souhaite commander {nom} ({prix}). Quantité : {quantite}. Ville : {ville}.",
+    "quantiteParDefaut": "…",
+    "villeParDefaut": "…"
+  },
+  "textes": {
+    "galerieTitre": "Ils l’ont adopté",
+    "commanderTitre": "Commander",
+    "commanderTexte": "Envoyez-nous la quantité souhaitée et votre ville sur WhatsApp. Nous confirmons avec vous la livraison.",
+    "precautionsTitre": "Précautions",
+    "precautionsTexte": "Mettre hors de la portée des enfants.",
+    "fabricant": "Fabriqué par Akim Cosmétiques, Douala, Cameroun",
+    "boutonCommander": "Commander sur WhatsApp",
+    "boutonHero": "Commander sur WhatsApp",
+    "avantApresTitre": "Avant / après",
+    "avantApresIntro": "Faites glisser le curseur pour comparer les photos avant et après.",
+    "avantApresIntroCote": "Comparez les photos avant et après.",
+    "avantLabel": "Avant",
+    "apresLabel": "Après",
+    "pairePrecedente": "Paire précédente",
+    "paireSuivante": "Paire suivante",
+    "quantiteLabel": "Quantité",
+    "produitsTitre": "Le baume"
+  },
+  "galerie": [
+    {
+      "base": "images/galerie/cliente-01",
+      "widths": [300, 600],
+      "largeur": 600,
+      "hauteur": 782,
+      "alt": "Cliente Lèvre Rose tenant le pot rose, gros plan"
+    },
+    {
+      "base": "images/galerie/cliente-02",
+      "widths": [300, 600],
+      "largeur": 600,
+      "hauteur": 384,
+      "alt": "Client Lèvre Rose, gros plan sur les lèvres"
+    },
+    {
+      "base": "images/galerie/cliente-03",
+      "widths": [300, 600],
+      "largeur": 600,
+      "hauteur": 466,
+      "alt": "Client Lèvre Rose, gros plan sur les lèvres"
+    },
+    {
+      "base": "images/galerie/cliente-04",
+      "widths": [300, 600],
+      "largeur": 600,
+      "hauteur": 600,
+      "alt": "Client Lèvre Rose, gros plan sur les lèvres"
+    },
+    {
+      "base": "images/galerie/grille-avant-apres",
+      "widths": [300, 600],
+      "largeur": 600,
+      "hauteur": 599,
+      "alt": "Photos clientes Lèvre Rose, lèvres sans puis avec le baume"
+    },
+    {
+      "base": "images/galerie/cliente-06",
+      "widths": [300, 600],
+      "largeur": 600,
+      "hauteur": 585,
+      "alt": "Clients Lèvre Rose, gros plans sur les lèvres"
+    }
+  ]
+}

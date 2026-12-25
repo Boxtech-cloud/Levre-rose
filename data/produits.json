@@ -1,0 +1,154 @@
+{
+  "produits": [
+    {
+      "id": "levre-rose",
+      "actif": true,
+      "nom": "Lèvre Rose",
+      "sousTitre": "by Naël",
+      "prix": 1000,
+      "devise": "FCFA",
+      "description": "La douceur qui sublime vos lèvres.",
+      "badge": "",
+      "photoPrincipale": {
+        "base": "images/produits/levre-rose-hero",
+        "widths": [400, 800],
+        "largeur": 800,
+        "hauteur": 1100,
+        "alt": "Cliente souriante tenant un pot de baume Lèvre Rose"
+      },
+      "avantApres": [
+        {
+          "avant": {
+            "base": "images/avant-apres/serie-1-avant",
+            "widths": [240],
+            "largeur": 240,
+            "hauteur": 240,
+            "alt": "Lèvres avant application du baume Lèvre Rose, photo cliente"
+          },
+          "apres": {
+            "base": "images/avant-apres/serie-1-apres",
+            "widths": [240],
+            "largeur": 240,
+            "hauteur": 240,
+            "alt": "Lèvres après application du baume Lèvre Rose, photo cliente"
+          }
+        },
+        {
+          "avant": {
+            "base": "images/avant-apres/serie-2-avant",
+            "widths": [240],
+            "largeur": 240,
+            "hauteur": 240,
+            "alt": "Lèvres avant application du baume Lèvre Rose, seconde photo cliente"
+          },
+          "apres": {
+            "base": "images/avant-apres/serie-2-apres",
+            "widths": [240],
+            "largeur": 240,
+            "hauteur": 240,
+            "alt": "Lèvres après application du baume Lèvre Rose, seconde photo cliente"
+          }
+        },
+        {
+          "avant": {
+            "base": "images/avant-apres/paire-1-avant",
+            "widths": [400, 636],
+            "largeur": 636,
+            "hauteur": 720,
+            "alt": "Lèvres avant application, paire 1"
+          },
+          "apres": {
+            "base": "images/avant-apres/paire-1-apres",
+            "widths": [400, 636],
+            "largeur": 636,
+            "hauteur": 720,
+            "alt": "Lèvres après application, paire 1"
+          }
+        },
+        {
+          "avant": {
+            "base": "images/avant-apres/paire-2-avant",
+            "widths": [400, 636],
+            "largeur": 636,
+            "hauteur": 720,
+            "alt": "Lèvres avant application, paire 2"
+          },
+          "apres": {
+            "base": "images/avant-apres/paire-2-apres",
+            "widths": [400, 636],
+            "largeur": 636,
+            "hauteur": 720,
+            "alt": "Lèvres après application, paire 2"
+          }
+        },
+        {
+          "avant": {
+            "base": "images/avant-apres/paire-3-avant",
+            "widths": [400, 636],
+            "largeur": 636,
+            "hauteur": 668,
+            "alt": "Lèvres avant application, paire 3"
+          },
+          "apres": {
+            "base": "images/avant-apres/paire-3-apres",
+            "widths": [400, 636],
+            "largeur": 636,
+            "hauteur": 668,
+            "alt": "Lèvres après application, paire 3"
+          }
+        },
+        {
+          "affichage": "cote",
+          "avant": {
+            "base": "images/avant-apres/p10-avant",
+            "widths": [480, 864],
+            "largeur": 864,
+            "hauteur": 1152,
+            "alt": "Portrait avant application, paire 10"
+          },
+          "apres": {
+            "base": "images/avant-apres/p10-apres",
+            "widths": [480, 864],
+            "largeur": 864,
+            "hauteur": 1152,
+            "alt": "Portrait après application, paire 10"
+          }
+        },
+        {
+          "affichage": "cote",
+          "avant": {
+            "base": "images/avant-apres/p11-avant",
+            "widths": [480, 864],
+            "largeur": 864,
+            "hauteur": 1152,
+            "alt": "Portrait avant application, paire 11"
+          },
+          "apres": {
+            "base": "images/avant-apres/p11-apres",
+            "widths": [480, 864],
+            "largeur": 864,
+            "hauteur": 1152,
+            "alt": "Portrait après application, paire 11"
+          }
+        },
+        {
+          "affichage": "cote",
+          "avant": {
+            "base": "images/avant-apres/p12-avant",
+            "widths": [480, 864],
+            "largeur": 864,
+            "hauteur": 1152,
+            "alt": "Portrait avant application, paire 12"
+          },
+          "apres": {
+            "base": "images/avant-apres/p12-apres",
+            "widths": [480, 864],
+            "largeur": 864,
+            "hauteur": 1152,
+            "alt": "Portrait après application, paire 12"
+          }
+        }
+      ]
+    }
+  ]
+}

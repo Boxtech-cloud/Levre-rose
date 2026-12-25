@@ -1,0 +1,14 @@
+Dossiers photos
+================
+
+produits/       Photo principale de chaque produit
+galerie/        Photos de la section « Ils l’ont adopté »
+avant-apres/    Paires avant / après pour le comparateur
+                serie-1 et serie-2 : grille d’origine
+                paire-1, paire-2, paire-3 : photos fournies ensuite
+                p10, p11, p12 : portraits avant / après distincts
+sources/        Photos d’origine (non affichées telles quelles sur la page)
+
+Pour ajouter une photo : déposez le fichier dans le bon dossier,
+puis indiquez son chemin dans data/produits.json ou data/config.json.
+Le guide complet est dans GUIDE-MODIFICATION.md.
